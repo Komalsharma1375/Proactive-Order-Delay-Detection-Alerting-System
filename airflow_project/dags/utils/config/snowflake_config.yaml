@@ -1,0 +1,8 @@
+snowflake:
+  user: komalsharma23
+  password: Bappa@70238907
+  account: ZTMPFNA-ES10290
+  warehouse: COMPUTE_WH
+  database: ecommerce_db
+  schema: analytics
+  role: ACCOUNTADMIN

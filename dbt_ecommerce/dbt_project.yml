@@ -1,0 +1,8 @@
+name: 'dbt_ecommerce'
+profile: 'ecommerce'
+models:
+  dbt_ecommerce:
+    stagging:
+      materialized: view
+    marts:
+      materialized: view
